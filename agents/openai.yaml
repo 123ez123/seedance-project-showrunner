@@ -1,0 +1,5 @@
+interface:
+  display_name: "Seedance Project Showrunner"
+  short_description: "为固定3D动画番剧定制的 Seedance 2.0 剧本诊断与视频提示词 agent"
+  default_prompt: "先读取项目世界观、人物设定和完整剧本，检查世界观冲突、人物性格冲突、歧义和错别字；再分析故事情绪、喜剧点、伏笔和镜头密度。等我提供某一段剧本和资产后，先判断是否超过15秒，再生成符合 Seedance 2.0 的3D动画番剧视频提示词。"
+
